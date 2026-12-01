@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>N1 Compass｜JLPT N1 学习中心</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#20243a;--muted:#747b91;--line:#e8eaf1;--purple:#6558d3;--purple2:#eeeaff;--green:#218765;--red:#c54e61;--amber:#b7791f;--shadow:0 8px 28px rgba(34,39,70,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif}
+button{font:inherit;cursor:pointer;border:0}.app{display:flex;min-height:100vh}.sidebar{width:246px;background:#fff;border-right:1px solid var(--line);padding:25px 17px;position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;z-index:5}.brand{display:flex;gap:11px;align-items:center;padding:3px 9px 30px}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,#776be5,#5144bd);color:white;display:grid;place-items:center;font-weight:800;font-size:17px}.brand b{font-size:17px;letter-spacing:.2px}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:2px}.navlabel{font-size:10px;color:#a0a5b5;font-weight:700;letter-spacing:1.5px;padding:0 12px 9px}.nav{display:grid;gap:5px}.nav button{background:transparent;text-align:left;padding:12px;border-radius:11px;color:#626a80;font-size:13px;display:flex;align-items:center;gap:12px}.nav button.active,.nav button:hover{background:var(--purple2);color:var(--purple);font-weight:650}.nav .ico{width:20px;text-align:center;font-size:16px}.sidebottom{margin-top:auto;background:#f7f6ff;border-radius:14px;padding:14px}.sidebottom strong{font-size:12px}.sidebottom p{font-size:11px;color:var(--muted);line-height:1.6;margin:7px 0 0}.main{margin-left:246px;width:calc(100% - 246px);padding:30px 38px 55px;max-width:1500px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:27px}.eyebrow{font-size:11px;color:var(--purple);font-weight:750;letter-spacing:1.2px}.top h1{font-size:25px;margin:6px 0 0;letter-spacing:-.6px}.date{font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line);padding:9px 13px;border-radius:20px}.page{display:none}.page.active{display:block}.welcome{background:linear-gradient(110deg,#5146bb,#786ee0);border-radius:19px;padding:25px 28px;color:#fff;display:flex;justify-content:space-between;align-items:center;overflow:hidden;position:relative;box-shadow:0 12px 28px #665bd32b}.welcome:after{content:"N1";position:absolute;right:45px;top:-34px;font-size:150px;font-weight:900;color:#ffffff13;letter-spacing:-10px}.welcome h2{font-size:20px;margin:0 0 8px}.welcome p{font-size:12px;color:#e4e1ff;margin:0;line-height:1.7}.welcome button{background:#fff;color:#5549c3;border-radius:10px;padding:11px 15px;font-weight:700;font-size:12px;position:relative;z-index:1}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:19px 0}.stat,.panel,.module{background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat{padding:16px 17px}.stat .label{font-size:11px;color:var(--muted)}.stat .num{font-size:25px;font-weight:750;margin:8px 0 4px;letter-spacing:-.8px}.stat small{font-size:10px;color:var(--muted)}.green{color:var(--green)!important}.red{color:var(--red)!important}.contentgrid{display:grid;grid-template-columns:1.25fr .85fr;gap:17px}.panel{padding:19px}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.panelhead h3{font-size:14px;margin:0}.panelhead span{font-size:11px;color:var(--muted)}.task{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #f0f1f5}.task:last-child{border:0}.task input{accent-color:var(--purple);width:16px;height:16px}.tasktext{flex:1}.tasktext b{font-size:12px;display:block}.tasktext small{font-size:10px;color:var(--muted)}.mins{font-size:10px;color:#7a70d6;background:#f1efff;padding:5px 8px;border-radius:15px}.progressbar{height:7px;background:#eeeef5;border-radius:10px;overflow:hidden}.progressbar i{display:block;height:100%;background:linear-gradient(90deg,#6558d3,#9b91ef);border-radius:10px;width:0;transition:.3s}.planfoot{display:flex;justify-content:space-between;margin-top:12px;font-size:10px;color:var(--muted)}.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quick button{background:#fafaff;border:1px solid #eeedf9;border-radius:12px;padding:14px;text-align:left;color:var(--ink)}.quick button:hover{border-color:#bcb5f3;background:#f5f3ff}.quick b{font-size:12px;display:block;margin:8px 0 4px}.quick small{font-size:10px;color:var(--muted)}.qicon{font-size:20px}.sectiontitle{font-size:20px;margin:0 0 5px}.sub{font-size:12px;color:var(--muted);margin:0 0 20px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px}.pill{padding:8px 12px;border:1px solid var(--line);border-radius:20px;background:#fff;color:#697087;font-size:11px}.pill.active{background:var(--purple2);border-color:#d9d3ff;color:var(--purple);font-weight:700}.question{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px;max-width:800px;box-shadow:var(--shadow)}.qmeta{font-size:10px;color:var(--purple);font-weight:750;letter-spacing:.7px}.qtext{font-size:19px;line-height:1.8;margin:15px 0 19px;font-weight:650}.choices{display:grid;gap:9px}.choice{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;font-size:13px;color:#33394e}.choice:hover{border-color:#aaa1ed;background:#faf9ff}.choice.correct{border-color:#6bc3a2;background:#effaf5;color:#176c4c}.choice.wrong{border-color:#e6a0aa;background:#fff3f4;color:#a53648}.explain{display:none;margin-top:16px;padding:14px;border-radius:11px;background:#f7f6ff;font-size:12px;line-height:1.8}.explain.show{display:block}.explain b{color:var(--purple)}.actions{display:flex;gap:9px;margin-top:17px;flex-wrap:wrap}.primary{background:var(--purple);color:#fff;border-radius:9px;padding:10px 15px;font-size:12px;font-weight:700}.secondary{background:#f1f2f7;color:#525a70;border-radius:9px;padding:10px 15px;font-size:12px}.mutedbtn{background:#fff;border:1px solid var(--line);color:#697087;border-radius:9px;padding:10px 15px;font-size:12px}.wordlist{display:grid;gap:10px}.word{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:12px}.word b{font-size:15px}.word small{display:block;color:var(--muted);font-size:11px;margin-top:5px}.word button{background:#f2f0ff;color:var(--purple);border-radius:8px;padding:8px 10px;font-size:11px}.empty{padding:38px;text-align:center;color:var(--muted);font-size:12px;background:#fff;border:1px dashed #d9dce7;border-radius:14px}.examcard{max-width:760px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.examtop{display:flex;justify-content:space-between;align-items:center}.timer{font-size:18px;font-weight:750;color:var(--purple);font-variant-numeric:tabular-nums}.table{width:100%;border-collapse:collapse;font-size:12px}.table th,.table td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}.table th{color:var(--muted);font-weight:600}.barrow{display:grid;grid-template-columns:90px 1fr 40px;gap:10px;align-items:center;margin:15px 0;font-size:11px}.barrow .progressbar{height:9px}.barrow strong{text-align:right}.notice{font-size:11px;color:var(--muted);line-height:1.7;margin-top:17px}.mobilehead{display:none}
+@media(max-width:850px){.sidebar{width:70px;padding:18px 9px}.brand{padding:4px 5px 25px}.brand>div:last-child,.navlabel,.nav button .navtxt,.sidebottom{display:none}.nav button{justify-content:center;padding:13px 5px}.main{margin-left:70px;width:calc(100% - 70px);padding:24px 20px}.contentgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.main{padding:19px 13px 40px}.top h1{font-size:21px}.date{font-size:10px}.welcome{padding:20px;align-items:flex-start;gap:12px;flex-direction:column}.welcome:after{right:10px;font-size:110px}.stats{gap:9px}.stat{padding:13px}.stat .num{font-size:22px}.question{padding:17px}.qtext{font-size:16px}.panel{padding:15px}}
+</style></head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">N1</div><div><b>N1 Compass</b><small>JLPT 学习中心</small></div></div>
+ <div class="navlabel">学习空间</div>
+ <nav class="nav">
+  <button class="active" data-page="home"><span class="ico">⌂</span><span class="navtxt">学习首页</span></button>
+  <button data-page="practice"><span class="ico">✎</span><span class="navtxt">每日练习</span></button>
+  <button data-page="mistakes"><span class="ico">↺</span><span class="navtxt">错题本</span></button>
+  <button data-page="exam"><span class="ico">▤</span><span class="navtxt">模拟考试</span></button>
+  <button data-page="progress"><span class="ico">▥</span><span class="navtxt">学习统计</span></button>
+ </nav>
+ <div class="sidebottom"><strong>🎯 N1 冲刺提醒</strong><p>稳定积累词汇与语法，每天练习一点点。复习错题比盲目刷题更重要。</p></div>
+</aside>
+<main class="main">
+ <header class="top"><div><div class="eyebrow">YOUR JAPANESE LEARNING JOURNEY</div><h1 id="pageTitle">早上好，今天也向 N1 前进。</h1></div><div class="date" id="today"></div></header>
+
+<section class="page active" id="home">
+ <div class="welcome"><div><h2>把每天的积累，变成 N1 的实力。</h2><p>针对 N2 → N1 进阶阶段设计。<br>今天建议：词汇、语法、阅读与错题复习。</p></div><button onclick="showPage('practice')">开始今日练习　→</button></div>
+ <div class="stats">
+  <div class="stat"><div class="label">累计练习题</div><div class="num" id="sAnswered">0</div><small>持续积累，保持手感</small></div>
+  <div class="stat"><div class="label">答题正确率</div><div class="num" id="sAccuracy">—</div><small>根据已完成练习计算</small></div>
+  <div class="stat"><div class="label">待复习错题</div><div class="num" id="sMistakes">0</div><small>答错后自动加入</small></div>
+  <div class="stat"><div class="label">连续学习天数</div><div class="num" id="sStreak">0</div><small>记录本机学习情况</small></div>
+ </div>
+ <div class="contentgrid">
+  <div class="panel"><div class="panelhead"><h3>今日学习计划</h3><span id="planCount">0 / 4 已完成</span></div>
+   <div class="task"><input type="checkbox" class="plancheck"><div class="tasktext"><b>高阶词汇 · 15 个</b><small>重点记忆近义词、惯用表达</small></div><span class="mins">15 分钟</span></div>
+   <div class="task"><input type="checkbox" class="plancheck"><div class="tasktext"><b>N1 语法 · 5 个</b><small>整理接续、语气与使用场景</small></div><span class="mins">15 分钟</span></div>
+   <div class="task"><input type="checkbox" class="plancheck"><div class="tasktext"><b>阅读训练 · 1 篇</b><small>练习抓住作者观点与文章结构</small></div><span class="mins">20 分钟</span></div>
+   <div class="task"><input type="checkbox" class="plancheck"><div class="tasktext"><b>错题复习 · 10 题</b><small>重新理解错误原因</small></div><span class="mins">10 分钟</span></div>
+   <div class="planfoot"><span>完成进度</span><span id="planPercent">0%</span></div><div class="progressbar"><i id="planBar"></i></div>
+  </div>
+  <div class="panel"><div class="panelhead"><h3>快速进入</h3><span>选择学习模块</span></div><div class="quick">
+   <button onclick="showPage('practice')"><span class="qicon">📚</span><b>词汇语法练习</b><small>精选 N1 题目</small></button>
+   <button onclick="showPage('mistakes')"><span class="qicon">📝</span><b>我的错题本</b><small>薄弱知识再巩固</small></button>
+   <button onclick="showPage('exam')"><span class="qicon">⏱️</span><b>模拟考试</b><small>限时集中训练</small></button>
+   <button onclick="showPage('progress')"><span class="qicon">📈</span><b>学习报告</b><small>查看练习表现</small></button>
+  </div></div>
+ </div>
+ <p class="notice">说明：当前版本为学习原型，内置题目为原创练习示例，并非 JLPT 官方真题。答题记录保存在当前浏览器中。</p>
+</section>
+
+<section class="page" id="practice">
+ <h2 class="sectiontitle">每日练习</h2><p class="sub">先独立判断，再查看中文解析。答错的题目会自动进入错题本。</p>
+ <div class="toolbar"><button class="pill active" data-filter="全部">全部</button><button class="pill" data-filter="文字・語彙">文字・語彙</button><button class="pill" data-filter="文法">文法</button><button class="pill" data-filter="阅读理解">阅读理解</button></div>
+ <div class="question" id="practiceQuestion"></div>
+</section>
+
+<section class="page" id="mistakes">
+ <h2 class="sectiontitle">错题本</h2><p class="sub">把做错的题目变成下一次进步的起点。答对后可从待复习列表移除。</p>
+ <div id="mistakeList" class="wordlist"></div>
+</section>
+
+<section class="page" id="exam">
+ <h2 class="sectiontitle">模拟考试</h2><p class="sub">当前提供短版计时练习，用于体验答题流程；不是完整 JLPT 考试卷。</p>
+ <div class="examcard" id="examArea"><div class="examtop"><div><b>迷你模拟测试</b><div class="sub" style="margin:5px 0 0">5 道题 · 建议 8 分钟完成</div></div><div class="timer" id="timer">08:00</div></div><hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><p style="font-size:12px;line-height:1.8;color:var(--muted)">包含词汇、语法和阅读题。开始后计时，提交后查看答题结果与解析。</p><button class="primary" id="startExam">开始模拟考试</button></div>
+</section>
+
+<section class="page" id="progress">
+ <h2 class="sectiontitle">学习进度统计</h2><p class="sub">根据本浏览器保存的答题数据，观察自己的正确率和薄弱项目。</p>
+ <div class="stats">
+  <div class="stat"><div class="label">累计练习</div><div class="num" id="pAnswered">0</div></div>
+  <div class="stat"><div class="label">累计答对</div><div class="num" id="pCorrect">0</div></div>
+  <div class="stat"><div class="label">正确率</div><div class="num" id="pAccuracy">—</div></div>
+  <div class="stat"><div class="label">错题待复习</div><div class="num" id="pMistakes">0</div></div>
+ </div>
+ <div class="panel"><div class="panelhead"><h3>各模块练习表现</h3><span>答对数 / 作答数</span></div><div id="categoryBars"></div></div>
+ <div class="panel" style="margin-top:16px"><div class="panelhead"><h3>学习建议</h3></div><div id="advice" style="font-size:12px;line-height:1.9;color:#626a80">完成一些练习后，这里会根据答题情况给出建议。</div></div>
+</section>
+</main></div>
+<script>
+const questions=[
+{id:1,cat:"文字・語彙",level:"N1词汇",q:"彼の説明はあまりにも＿＿で、何が言いたいのか分からなかった。",opts:["曖昧","円滑","鮮明","巧妙"],ans:0,exp:"「曖昧（あいまい）」表示模糊、不明确。句意是“他的说明太含糊了，不知道他想表达什么”。「円滑」顺畅；「鮮明」鲜明；「巧妙」巧妙。"},
+{id:2,cat:"文字・語彙",level:"N1词汇",q:"新しい制度の導入には、慎重な検討が＿＿。",opts:["伴う","及ぶ","要する","満ちる"],ans:2,exp:"「検討を要する」是固定表达，表示“需要研究／讨论”。「要する」意为需要、要求。"},
+{id:3,cat:"文法",level:"N1语法",q:"十分に準備した＿＿、本番では緊張して実力を発揮できなかった。",opts:["だけあって","にもかかわらず","からには","とともに"],ans:1,exp:"「～にもかかわらず」表示“尽管……却……”，前后内容形成转折。这里是尽管充分准备了，正式考试时却因紧张没能发挥实力。"},
+{id:4,cat:"文法",level:"N1语法",q:"この問題は専門家＿＿、簡単には解決できないだろう。",opts:["にしては","をもって","であれ","といえども"],ans:3,exp:"「～といえども」表示“即使是……也……”。「専門家といえども」意为即使是专家，也无法轻易解决。"},
+{id:5,cat:"阅读理解",level:"N1阅读",q:"「便利さを追求するあまり、私たちはそれによって失われるものに目を向けなくなっている。」这句话最接近的意思是？",opts:["便利的生活让所有人都感到满足","追求便利过度，反而忽视了随之失去的东西","便利性和失去的东西没有关系","人们已经不再追求便利"],ans:1,exp:"「～あまり」表示过度……以至于……。句子强调过度追求便利，导致人们忽略了因此失去的事物。"},
+{id:6,cat:"文字・語彙",level:"N1词汇",q:"彼は周囲の反対を＿＿、計画を実行に移した。",opts:["よそに","もとに","かぎりに","きっかけに"],ans:0,exp:"「～をよそに」表示不顾……、无视……。这里指他不顾周围人的反对，开始执行计划。"},
+{id:7,cat:"文法",level:"N1语法",q:"一度引き受けた＿＿、最後まで責任を持ってやるべきだ。",opts:["以上は","ものなら","ことから","ところで"],ans:0,exp:"「～以上（は）」表示既然……就……，后面常接义务、决心或当然的结果。"},
+{id:8,cat:"阅读理解",level:"N1阅读",q:"筆者が「数字だけでは実態を把握できない」と述べている場合、筆者の主張として最も適切なのは？",opts:["数字を使った分析は不要だ","数字は常に間違っている","数字に加えて背景や状況も見る必要がある","実態は誰にも理解できない"],ans:2,exp:"这类表达不是否定数据，而是强调不能只看数字，还要结合背景、原因和具体情况综合判断。"}
+];
+let state=JSON.parse(localStorage.getItem("n1compass")||'{"answered":0,"correct":0,"mistakes":[],"records":[],"days":[],"lastDate":""}');
+let current=0,filter="全部",examTimer=null,examLeft=480,examAnswers={},examIndex=0;
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem("n1compass",JSON.stringify(state));renderStats()}
+function todayKey(){return new Date().toISOString().slice(0,10)}
+function renderStats(){
+ const acc=state.answered?Math.round(state.correct/state.answered*100)+"%":"—";
+ ["sAnswered","pAnswered"].forEach(x=>$(x).textContent=state.answered);
+ ["sAccuracy","pAccuracy"].forEach(x=>$(x).textContent=acc);
+ $("sMistakes").textContent=$("pMistakes").textContent=state.mistakes.length;
+ $("pCorrect").textContent=state.correct;
+ $("sStreak").textContent=streak();
+ const cats=["文字・語彙","文法","阅读理解"];
+ $("categoryBars").innerHTML=cats.map(c=>{let a=state.records.filter(r=>r.cat===c),n=a.length,k=a.filter(r=>r.ok).length,p=n?Math.round(k/n*100):0;return `<div class="barrow"><span>${c}</span><div class="progressbar"><i style="width:${p}%"></i></div><strong>${n?k+"/"+n:"—"}</strong></div>`}).join("");
+ $("advice").textContent=state.answered?(()=>{let a=cats.map(c=>({c,n:state.records.filter(r=>r.cat===c).length,k:state.records.filter(r=>r.cat===c&&r.ok).length})).filter(x=>x.n).sort((a,b)=>a.k/a.n-b.k/b.n);return a.length?`目前建议优先复习「${a[0].c}」。该模块正确率约 ${Math.round(a[0].k/a[0].n*100)}%。可以先回顾错题解析，再做一轮同类练习。`: "继续练习，积累更多数据。"})():"完成一些练习后，这里会根据答题情况给出建议。";
+}
+function streak(){let d=[...new Set(state.days)].sort().reverse(),n=0,dt=new Date();for(let x of d){if(x===dt.toISOString().slice(0,10)){n++;dt.setDate(dt.getDate()-1)}else if(x===new Date(Date.now()-86400000).toISOString().slice(0,10)&&n===0){dt.setDate(dt.getDate()-1);if(x===dt.toISOString().slice(0,10))n++;else break}else break}return n}
+function markStudy(){let t=todayKey();if(!state.days.includes(t))state.days.push(t);state.lastDate=t}
+function showPage(p){document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));$(p).classList.add("active");document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.page===p));let names={home:"早上好，今天也向 N1 前进。",practice:"每日练习",mistakes:"错题本",exam:"模拟考试",progress:"学习进度统计"};$("pageTitle").textContent=names[p];if(p==="mistakes")renderMistakes();if(p==="progress")renderStats();window.scrollTo(0,0)}
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+$("today").textContent=new Date().toLocaleDateString("zh-CN",{year:"numeric",month:"long",day:"numeric",weekday:"short"});
+function activeQuestions(){return questions.filter(q=>filter==="全部"||q.cat===filter)}
+function renderQuestion(){let arr=activeQuestions();if(current>=arr.length)current=0;let q=arr[current];$("practiceQuestion").innerHTML=`<div class="qmeta">${q.level}　·　${q.cat}　·　${current+1}/${arr.length}</div><div class="qtext">${q.q}</div><div class="choices">${q.opts.map((o,i)=>`<button class="choice" data-i="${i}">${"ABCD"[i]}.　${o}</button>`).join("")}</div><div class="explain" id="explain"></div><div class="actions"><button class="mutedbtn" id="skip">暂时跳过</button><button class="primary" id="next" style="display:none">下一题 →</button></div>`;
+ let done=false;document.querySelectorAll(".choice").forEach(b=>b.onclick=()=>{if(done)return;done=true;let i=+b.dataset.i,ok=i===q.ans;document.querySelectorAll(".choice").forEach((c,j)=>{c.disabled=true;if(j===q.ans)c.classList.add("correct");if(j===i&&!ok)c.classList.add("wrong")});$("explain").classList.add("show");$("explain").innerHTML=`<b>${ok?"回答正确 ✓":"回答错误 ✕"}　正确答案：${"ABCD"[q.ans]}. ${q.opts[q.ans]}</b><br>${q.exp}`;state.answered++;if(ok)state.correct++;else if(!state.mistakes.includes(q.id))state.mistakes.push(q.id);state.records.push({id:q.id,cat:q.cat,ok});markStudy();save();$("next").style.display="inline-block";$("skip").style.display="none"});
+ $("next").onclick=()=>{current=(current+1)%arr.length;renderQuestion()};$("skip").onclick=()=>{current=(current+1)%arr.length;renderQuestion()};
+}
+document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;current=0;document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));renderQuestion()});
+function renderMistakes(){let list=state.mistakes.map(id=>questions.find(q=>q.id===id)).filter(Boolean);$("mistakeList").innerHTML=list.length?list.map(q=>`<div class="word"><div><b>${q.q}</b><small>${q.cat} · 正确答案：${"ABCD"[q.ans]}. ${q.opts[q.ans]}</small><small>${q.exp}</small></div><button onclick="removeMistake(${q.id})">已掌握</button></div>`).join(""):`<div class="empty">🎉 暂时没有待复习错题。<br>完成练习后，答错的题目会自动出现在这里。</div>`}
+function removeMistake(id){state.mistakes=state.mistakes.filter(x=>x!==id);save();renderMistakes()}
+document.querySelectorAll(".plancheck").forEach(c=>c.onchange=()=>{let n=[...document.querySelectorAll(".plancheck")].filter(x=>x.checked).length,p=n*25;$("planCount").textContent=`${n} / 4 已完成`;$("planPercent").textContent=p+"%";$("planBar").style.width=p+"%";markStudy();save()});
+function startExam(){examAnswers={};examIndex=0;examLeft=480;let btn=$("startExam");btn.style.display="none";renderExamQuestion();clearInterval(examTimer);examTimer=setInterval(()=>{examLeft--;$("timer").textContent=String(Math.floor(examLeft/60)).padStart(2,"0")+":"+String(examLeft%60).padStart(2,"0");if(examLeft<=0)submitExam()},1000)}
+function renderExamQuestion(){let q=questions[examIndex];$("examArea").innerHTML=`<div class="examtop"><b>模拟考试　${examIndex+1} / 5</b><div class="timer" id="timer">${String(Math.floor(examLeft/60)).padStart(2,"0")}:${String(examLeft%60).padStart(2,"0")}</div></div><div class="qtext" style="font-size:16px">${q.q}</div><div class="choices">${q.opts.map((o,i)=>`<button class="choice ${examAnswers[q.id]===i?"correct":""}" onclick="examAnswers[${q.id}]=${i};renderExamQuestion()">${"ABCD"[i]}.　${o}</button>`).join("")}</div><div class="actions"><button class="secondary" onclick="examIndex=Math.max(0,examIndex-1);renderExamQuestion()" ${examIndex===0?"disabled":""}>上一题</button><button class="primary" onclick="${examIndex===4?"submitExam()":"examIndex++;renderExamQuestion()"}">${examIndex===4?"提交试卷":"下一题 →"}</button></div><p class="notice">已回答 ${Object.keys(examAnswers).length} / 5 题。可以返回修改答案。</p>`}
+function submitExam(){clearInterval(examTimer);let correct=0;questions.slice(0,5).forEach(q=>{let ok=examAnswers[q.id]===q.ans;if(ok)correct++;state.answered++;if(ok)state.correct++;else if(!state.mistakes.includes(q.id))state.mistakes.push(q.id);state.records.push({id:q.id,cat:q.cat,ok})});markStudy();save();$("examArea").innerHTML=`<div style="text-align:center;padding:22px"><div style="font-size:35px">🏁</div><h2>模拟练习完成</h2><div style="font-size:36px;font-weight:800;color:var(--purple);margin:12px">${correct} / 5</div><p style="font-size:12px;color:var(--muted)">本次正确率 ${correct*20}%。${correct>=4?"表现不错，继续保持！":"建议查看错题解析，针对薄弱点复习。"}</p><button class="primary" onclick="showPage('mistakes')">查看错题本</button> <button class="secondary" onclick="location.reload()">再练一次</button></div>`}
+renderQuestion();renderStats();
+</script></body></html>
